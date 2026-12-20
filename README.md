@@ -62,5 +62,4 @@ and college-provided starter code are not included.
 Hasan Alzangana
 Computer Programming – Algonquin College
 
-Hasan Alzangana
-Computer Programming – Algonquin College
+
